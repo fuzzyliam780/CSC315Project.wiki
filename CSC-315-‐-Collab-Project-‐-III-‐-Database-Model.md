@@ -1,4 +1,4 @@
-Link: https://github.com/TCNJ-degoodj/project-group07/blob/master/docs/CSC 315 - Collab Project - III - Database Model.pdf
+[Link to document](https://github.com/TCNJ-degoodj/project-group07/blob/master/docs/CSC%20315%20-%20Collab%20Project%20-%20III%20-%20Database%20Model.pdf)
 ## In this Phase we:
 ### Developed an ER Diagram:
 - Show all entities and the relationships
