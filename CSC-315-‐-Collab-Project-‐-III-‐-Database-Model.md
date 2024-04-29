@@ -8,28 +8,6 @@ Link: https://github.com/TCNJ-degoodj/project-group07/blob/master/docs/CSC 315 -
 - Map the ER diagram to a relational schema
 - Specify the primary keys and show the foreign key relationships between the relations
 
-### Entities
-* Goat
-* Weight
-* Note
-### Attributes
-* EID, Visual tag, Status (Current, Dead, Off Farm, Sold), DoB, Gender
-* WeightID, Type, WeightValue, Date
-* Note, NoteID, CreatedDate, NoteText
-### Relations
-* Parent_Of (Recursive between Goat)
-* DamOrSire (is Goat A the Dam or Sire of Goat B)
-* Weighed (Goat – Weight)
-* Has (Goat – Note)
-
-### Note
-* Types of Weight
-* Birth weight
-* Weaning weight
-* Winter weight
-* Last Weight (Current?)
-* Sale weight
-
 ### Estimate the following:
 - Initial database size (estimated number of records * average size of a record)
 - Search types and estimated number of searches required per query
