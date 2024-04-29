@@ -1,4 +1,5 @@
-https://youtu.be/sfox1WVryhI
+
+[![Topic Pitch for Project](https://youtu.be/sfox1WVryhI)](https://www.youtube.com/watch?v=sfox1WVryhI)
 
 Here we have our project proposal in the form of a video in which we will cover:
 * Research problems that we plan to address
